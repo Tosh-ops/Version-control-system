@@ -6,4 +6,4 @@ lightgbm
 matplotlib
 seaborn
 jupyter
-tensorflow
+torch
